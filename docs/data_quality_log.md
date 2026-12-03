@@ -400,3 +400,11 @@ Cohort: funnel cohort (238,636 new users, 7-day window). Returned = session_star
 - Recomputed Day 7 retention from raw session_start events in Pandas, without using SQL flags. Same definitions: UTC dates, exact Day 7, new users with no earlier activity, first_visit on or before 24 Jan 2021.
 - Result matched SQL: eligible users 238,636; returned on Day 7 1,586; retention 0.66%.
 - Limitation: both implementations use the same definitions, so this tests the logic and not whether the definitions are right.
+
+
+## 3 Dec 2026: orders outside the reporting table (query 31_orders_not_in_reporting_table.sql)
+
+- 2 orders from 2 users (revenue 246.0) belong to users not in rpt_user_metrics. Likely users with earlier activity, excluded from new-user cohorts (cause not directly verified).
+- Effect: Power BI shows a (Blank) value in channel and device slicers for these orders. Funnel and retention measures are unaffected (they read rpt_user_metrics).
+- Share: 0.06% of orders, about 0.1% of revenue in the orders table.
+- Decision: keep orders table as validated; hide (Blank) in slicers; document here.
