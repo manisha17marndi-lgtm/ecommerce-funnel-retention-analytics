@@ -408,3 +408,11 @@ Cohort: funnel cohort (238,636 new users, 7-day window). Returned = session_star
 - Effect: Power BI shows a (Blank) value in channel and device slicers for these orders. Funnel and retention measures are unaffected (they read rpt_user_metrics).
 - Share: 0.06% of orders, about 0.1% of revenue in the orders table.
 - Decision: keep orders table as validated; hide (Blank) in slicers; document here.
+
+## 4 Dec 2026: Power BI retention measures validated
+
+- D1 / D7 / D30 retention cards: 4.21% / 0.66% / 0.13% (match SQL).
+- Weekly cohort matrix (Heat D1/D7/D30 %) reproduces the weekly SQL table, including blank cells for cohorts without enough days. Total 257,299 users.
+- Retention by channel table reproduces the SQL channel table (all six main channels; total 223 D30 returners).
+- Data deleted / other shows blank (not 0) for D30 in DAX because no rows match; SQL showed 0.00% and 0. Same data, different display.
+- An earlier version of the retention cards read about 100 times too small. [ An earlier version of the retention cards showed 0.04, 0.01 and 0.00. Cause: the DAX measures return proportions (0.0421, 0.0066, 0.0013) and the format was set to General, so they displayed as decimals. Fixed by setting the format to Percentage with 2 decimal places. Values now match SQL (4.21%, 0.66%, 0.13%).]
