@@ -433,3 +433,32 @@ Cohort: funnel cohort, grouped by month of first visit. Power BI matrix and a se
 - December: highest conversion and revenue per user, lowest D1/D7 among the months (D7 equal to January within rounding). Rough z-scores for conversion: December vs November about 6, January vs November about 4 (back-of-envelope, post hoc, not formally tested).
 - Cause unknown. Season (Black Friday, holidays), traffic mix and promotions cannot be separated, and there is no earlier year to compare.
 - January covers first visits up to 24 January only, so compare rates, not counts.
+
+## 4 Dec 2026: Power BI funnel page validated
+
+Users reaching each stage within 7 days of first visit. Power BI values match the SQL results.
+
+| Selection | First visit | View item | Add to cart | Begin checkout | Purchase | Matches SQL |
+|---|---|---|---|---|---|---|
+| No slicer | 238,636 | 50,110 | 9,644 | 7,231 | 2,424 | Yes |
+| Paid Search | 13,049 | 2,705 | 477 | 371 | 133 | Yes |
+| Desktop | 138,616 | 29,289 | 5,632 | 4,195 | 1,395 | Yes |
+
+Conversion by channel and device (charts reproduce the SQL tables):
+
+| Group | Conversion 7d | Users | Buyers |
+|---|---|---|---|
+| Organic Search | 1.03% | 91,545 | 947 |
+| Unclassified (obfuscated) | 1.02% | 43,040 | 440 |
+| Paid Search | 1.02% | 13,049 | 133 |
+| Direct | 1.01% | 56,880 | 572 |
+| Referral | 0.99% | 22,219 | 220 |
+| Store referral (own domain) | 0.91% | 11,824 | 108 |
+| Desktop | 1.01% | 138,616 | 1,395 |
+| Mobile | 1.04% | 94,670 | 982 |
+| Tablet | 0.88% | 5,350 | 47 |
+
+Notes:
+- "Data deleted / other" (79 users, 4 buyers) is excluded from the channel chart only, because its rate rests on too few users.
+- Stage table Total row removed: the same users appear in several stages, so a total is meaningless.
+- Add_to_cart looks under-recorded (3,175 users reached checkout with no cart event). Read the cart stage with care.
