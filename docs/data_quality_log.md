@@ -416,3 +416,20 @@ Cohort: funnel cohort (238,636 new users, 7-day window). Returned = session_star
 - Retention by channel table reproduces the SQL channel table (all six main channels; total 223 D30 returners).
 - Data deleted / other shows blank (not 0) for D30 in DAX because no rows match; SQL showed 0.00% and 0. Same data, different display.
 - An earlier version of the retention cards read about 100 times too small. [ An earlier version of the retention cards showed 0.04, 0.01 and 0.00. Cause: the DAX measures return proportions (0.0421, 0.0066, 0.0013) and the format was set to General, so they displayed as decimals. Fixed by setting the format to Percentage with 2 decimal places. Values now match SQL (4.21%, 0.66%, 0.13%).]
+
+
+## 4 Dec 2026: monthly comparison (Power BI matrix vs Python)
+
+Cohort: funnel cohort, grouped by month of first visit. Power BI matrix and a separate Pandas calculation agree in every cell.
+
+| month | users | buyers | conversion 7d | revenue per user 7d | D1 | D7 |
+|---|---|---|---|---|---|---|
+| 2020-11 | 71,728 | 673 | 0.94% | 0.768 | 5.16% | 0.94% |
+| 2020-12 | 96,760 | 1,233 | 1.27% | 0.958 | 3.93% | 0.54% |
+| 2021-01 | 70,148 | 518 | 0.74% | 0.532 | 3.75% | 0.56% |
+| Total | 238,636 | 2,424 | 1.02% | 0.776 | 4.21% | 0.66% |
+
+- Monthly revenue (55,062 + 92,698 + 37,346) = 185,106, equal to the validated 7-day revenue.
+- December: highest conversion and revenue per user, lowest D1/D7 among the months (D7 equal to January within rounding). Rough z-scores for conversion: December vs November about 6, January vs November about 4 (back-of-envelope, post hoc, not formally tested).
+- Cause unknown. Season (Black Friday, holidays), traffic mix and promotions cannot be separated, and there is no earlier year to compare.
+- January covers first visits up to 24 January only, so compare rates, not counts.
