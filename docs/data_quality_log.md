@@ -462,3 +462,32 @@ Notes:
 - "Data deleted / other" (79 users, 4 buyers) is excluded from the channel chart only, because its rate rests on too few users.
 - Stage table Total row removed: the same users appear in several stages, so a total is meaningless.
 - Add_to_cart looks under-recorded (3,175 users reached checkout with no cart event). Read the cart stage with care.
+
+## 7 Dec 2026: Power BI retention line chart and revenue page validated
+
+Retention page, D1 retention by cohort week (line chart, Y-axis from 0):
+
+| Check | Result |
+|---|---|
+| Shape matches the weekly SQL table (peak 5.83% on 15 Nov 2020, low 2.81% on 27 Dec 2020, 4.22% on 17 Jan 2021) | Yes |
+| Line stops at 24 Jan 2021 (later cohorts lack Day 1 data) | Yes |
+
+Revenue page, cards and channel table reproduce the SQL results:
+
+| Measure | Power BI | Matches SQL / Python |
+|---|---|---|
+| Revenue 7d | 185,106 | Yes |
+| Orders 7d | 2,739 | Yes |
+| AOV 7d | 67.58 | Yes |
+| Revenue per user 7d | 0.776 | Yes |
+| Repeat rate 30d | 11.06% | Yes |
+| Valid orders (all) | 3,542 | Yes |
+| Revenue (all valid orders) | 243,430 | Yes |
+
+Revenue 7d by cohort month (Python): 2020-11 = 55,062; 2020-12 = 92,698; 2021-01 = 37,346 (sum 185,106).
+
+Notes:
+- "Data deleted / other" (79 users, 4 orders) is excluded from the three channel bar charts only. It stays in the channel table.
+- Channel differences in AOV, revenue per user and repeat rate were not significant after correction, so the bars are not a ranking of channel quality.
+- No cost data, so no return-on-spend or margin claim. Revenue per user is observed revenue in 7 days, not lifetime value.
+- January is partial (funnel cohort stops at 24 Jan), so compare rates, not totals.
