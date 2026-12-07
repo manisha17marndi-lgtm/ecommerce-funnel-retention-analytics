@@ -2,7 +2,7 @@
 
 **E-commerce Funnel, Conversion & Retention Analytics (Google Merchandise Store GA4 sample)**
 
-Prepared by: [Your Name] | Version 1.0 | 7 Dec 2026 | Analysis window: 1 Nov 2020 – 31 Jan 2021
+Prepared by: Manisha Marndi | Version 1.0 | 7 Dec 2026 | Analysis window: 1 Nov 2020 – 31 Jan 2021
 
 > **Portfolio disclosure:** This is a portfolio project on the public, obfuscated Google Merchandise Store GA4 sample dataset. Findings describe this sample, not real company performance. All values below were checked against SQL (BigQuery), an independent Pandas calculation, or both, as noted in the project's data quality log.
 
