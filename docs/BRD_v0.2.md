@@ -2,7 +2,7 @@
 
 **E-commerce Funnel, Conversion & Retention Analytics Initiative**
 
-Prepared by: [Your Name], Data Analyst | Version 0.2 (Draft) | [Date]
+Prepared by:Manisha Marndi | Version 0.2 (Draft) | [Date]
 
 > **Portfolio disclosure:** This is a portfolio project. It analyses the publicly available, obfuscated Google Merchandise Store GA4 sample dataset. Stakeholders and business context are role-played for practice. No real company has endorsed or reviewed this work, and findings must not be presented as real company performance.
 
@@ -12,7 +12,7 @@ Prepared by: [Your Name], Data Analyst | Version 0.2 (Draft) | [Date]
 |---|---|
 | Document title | BRD – E-commerce Funnel, Conversion & Retention Analytics |
 | Project name | Product Funnel, Conversion & Customer Retention Analytics |
-| Prepared by | [Your Name], Data Analyst |
+| Prepared by | Manisha Marndi ,  |
 | Business sponsor (role-played) | Head of E-commerce / Growth |
 | Reviewers (role-played) | Product Manager, CRM Lead, Marketing Lead |
 | Version / status | 0.2 – Draft, revised after analysis, pending stakeholder review |
