@@ -107,7 +107,7 @@ I ran every query and check myself and used an AI assistant to speed up drafting
 
 ## Documentation
 
-- [Case study (2 pages, PDF)](docs/case_study.pdf): the question, findings, recommendation and limitations
+- [Case study (2 pages, PDF)](docs/Case_Study.pdf): the question, findings, recommendation and limitations
 - [Business requirements document (v0.2)](docs/BRD_v0.2.md): the business problem, scope, definitions and what changed after the analysis
 - [Metric and data dictionary](docs/metric_and_data_dictionary.md): how every metric is defined and what each table contains
 - [Data quality log](docs/data_quality_log.md): what was found in the data and every decision taken
