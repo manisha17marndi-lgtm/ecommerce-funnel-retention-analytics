@@ -59,7 +59,7 @@ Test clearer product entry points for new visitors, with the share of new users 
 
 ## Data
 
-- **Source:** `bigquery-public-data.ga4_obfuscated_sample_ecommerce` (Google Merchandise Store GA4 sample).
+- **Source:** `bigquery-public-data.ga4_obfuscated_sample_ecommerce` ([Google Merchandise Store GA4 sample](https://developers.google.com/analytics/bigquery/web-ecommerce-demo-dataset)).
 - **Size in the window:** 4,295,584 events from 270,154 users over 92 days.
 - **A user** is a device or browser identifier, not a verified person.
 
